@@ -1,0 +1,9 @@
+text,sentiment,confidence
+"This movie was absolutely fantastic, I loved every minute!",positive,0.7767
+"Terrible film. Boring, predictable and a complete waste of time.",negative,0.9222
+It was not good at all.,negative,0.799
+A heartwarming story with brilliant performances.,positive,0.9496
+I would not recommend this to anyone.,negative,0.5943
+The plot was dull but the acting was surprisingly great.,negative,0.6344
+"Worst product I have ever bought, total garbage.",negative,0.9579
+"An okay movie, nothing special.",negative,0.79
